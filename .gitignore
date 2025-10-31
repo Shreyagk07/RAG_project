@@ -1,0 +1,106 @@
+# ----------------------------------------------------------------
+# SECRETS & CONFIGURATION
+# ----------------------------------------------------------------
+# Never commit your secret keys or local configuration!
+.env
+.env.*
+*.ini
+*.cfg
+*.secrets
+
+# ----------------------------------------------------------------
+# PYTHON VIRTUAL ENVIRONMENTS
+# ----------------------------------------------------------------
+# These are built locally and can be very large
+.venv/
+venv/
+env/
+*.env/
+
+# ----------------------------------------------------------------
+# PYTHON CACHE & ARTIFACTS
+# ----------------------------------------------------------------
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python distribution/packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ----------------------------------------------------------------
+# LOCAL DATA & DATABASES
+# ----------------------------------------------------------------
+# Local databases (like for your vector store)
+*.db
+*.sqlite3
+*.rdb
+
+# Sensitive or large data files
+# NOTE: If your RAG project needs to include specific small PDFs or TXT
+# files in the repo, you can remove the lines below or be more specific.
+*.pdf
+*.csv
+*.jsonl
+data/
+uploads/
+documents/
+
+# ----------------------------------------------------------------
+# IDE & EDITOR FILES
+# ----------------------------------------------------------------
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+
+# SublimeText
+*.sublime-project
+*.sublime-workspace
+
+# ----------------------------------------------------------------
+# OPERATING SYSTEM FILES
+# ----------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----------------------------------------------------------------
+# LOGS & TESTING
+# ----------------------------------------------------------------
+*.log
+logs/
+.pytest_cache/
+.coverage
+htmlcov/
+# Add these two lines (if they aren't there)
+node_modules/
+qdrant_storage/
